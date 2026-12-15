@@ -1,0 +1,4 @@
+# Environment files
+/api/app/.venv/
+/deploy/.env
+.vscode

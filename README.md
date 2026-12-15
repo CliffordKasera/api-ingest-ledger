@@ -3,7 +3,11 @@
 
 Pulls daily KES FX rates (USD, EUR, GBP) from an upstream API and accepts webhook pushes without duplicate writes, lost payloads, or silent failures.
 
-Live demo: https://pakrotek.co.ke
+
+## Screenshot
+
+![API ingest ledger dashboard](web/public/Screenshot%20From%202026-12-15%2015-47-55.png)
+
 
 ## What this proves
 
