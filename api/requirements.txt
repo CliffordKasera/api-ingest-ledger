@@ -1,0 +1,16 @@
+# Web framework & ASGI server
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+
+# PostgreSQL v3 driver (binary wheel avoids needing libpq-dev in slim containers)
+psycopg[binary]>=3.2.0,<4.0.0
+
+# Outbound async HTTP client for FX polling
+httpx>=0.28.0,<1.0.0
+
+# Testing
+pytest>=8.3.0,<9.0.0
+pytest-asyncio>=0.24.0,<1.0.0
+respx>=0.22.0,<1.0.0
+
+python-dotenv>=1.0.0,<2.0.0
